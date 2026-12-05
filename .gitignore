@@ -1,0 +1,4 @@
+*.state
+*.log
+watchdog.env
+.DS_Store
